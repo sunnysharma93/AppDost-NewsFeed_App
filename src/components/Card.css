@@ -1,0 +1,45 @@
+/* Card.css */
+
+/* subtle card hover scaling */
+.card-container:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* add border bottom shadow for images */
+.card-image-wrapper {
+  overflow: hidden;
+  border-bottom: 1px solid #e5e7eb; /* light gray border */
+}
+
+/* smooth image zoom on hover */
+.card-image-wrapper img {
+  transition: transform 0.5s ease;
+}
+
+.card-image-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* title styling */
+.card-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  color: #111827; /* Tailwind gray-900 */
+}
+
+/* description styling */
+.card-desc {
+  font-family: 'Inter', sans-serif;
+  color: #4b5563; /* Tailwind gray-700 */
+}
+
+/* button styling override for subtle shadow */
+.card-btn {
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card-btn:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
